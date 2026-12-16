@@ -1,4 +1,5 @@
 @echo off
+setlocal enabledelayedexpansion
 title Exoplanet Hunter - PC Worker
 cd /d "%~dp0"
 
@@ -18,8 +19,8 @@ if not exist ".env" (
     set /p DB_URI="Paste Supabase DB URI: "
     set /p W_NAME="Enter a unique name for this PC: "
     (
-        echo DB_URI=%DB_URI%
-        echo WORKER_NAME=%W_NAME%
+        echo DB_URI=!DB_URI!
+        echo WORKER_NAME=!W_NAME!
     ) > .env
 )
 

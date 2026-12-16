@@ -18,7 +18,7 @@ A candidate is not a confirmed planet. Everything after the search is about tryi
 1. Install Python 3.10+ and tick **Add Python to PATH**.
 2. Double-click `run_windows.bat`.
 3. If you have a `venv` left over from an older version, run `venv\Scripts\pip.exe install -r requirements.txt` once.
-4. The first time, it asks for the database password and a unique worker name.
+4. The first time, it asks for the database URI and a unique worker name.
 
 ### Linux
 ```bash
