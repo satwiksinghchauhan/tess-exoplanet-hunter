@@ -1,0 +1,12 @@
+astroquery
+astropy
+lightkurve
+pandas
+numpy
+scipy
+matplotlib
+psycopg2-binary
+requests
+python-dotenv
+tqdm
+triceratops
