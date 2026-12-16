@@ -22,9 +22,9 @@ pip install -r requirements_mobile.txt
 
 if [ ! -f ".env" ]; then
     echo "First-time setup: enter your cluster credentials below."
-    read -r -p "Paste Supabase DB Password: " DB_PASS
-    read -r -p "Enter a unique name for this phone (e.g. hanshal-15r): " W_NAME
-    printf "SUPABASE_DB_PASS=%s\nWORKER_NAME=%s\n" "$DB_PASS" "$W_NAME" > .env
+    read -r -p "Paste Supabase DB URI: " DB_URI
+    read -r -p "Enter a unique name for this phone: " W_NAME
+    printf "DB_URI=%s\nWORKER_NAME=%s\n" "$DB_URI" "$W_NAME" > .env
 fi
 
 termux-wake-lock || true

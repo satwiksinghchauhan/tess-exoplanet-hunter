@@ -15,10 +15,10 @@ if not exist "venv\Scripts\python.exe" (
 
 if not exist ".env" (
     echo First-time setup: enter your cluster credentials below.
-    set /p DB_PASS="Paste Supabase DB Password: "
-    set /p W_NAME="Enter a unique name for this PC (e.g. aryaman-rtx4060): "
+    set /p DB_URI="Paste Supabase DB URI: "
+    set /p W_NAME="Enter a unique name for this PC: "
     (
-        echo SUPABASE_DB_PASS=%DB_PASS%
+        echo DB_URI=%DB_URI%
         echo WORKER_NAME=%W_NAME%
     ) > .env
 )
